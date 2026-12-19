@@ -16,7 +16,7 @@ Trở về đúng dòng đang đọc giữa nền giấy sáng và những dãy 
 
 **Sổ từ**　Chọn một cụm từ trong sách, tra nghĩa và lưu cả câu để ôn lại trong ngữ cảnh.
 
-**Góc nghe**　Ghép sách với bản thu hoặc chọn nhạc từ thiết bị. Bạn có thể hẹn giờ tắt trước khi ngủ.
+**Góc nghe**　Chọn một trong 12 phòng đọc, nghe nhạc không lời cùng tiếng mưa xa hoặc sóng biển. Bạn có thể chỉnh từng lớp âm thanh, ghép sách với bản thu trên máy và hẹn giờ tắt.
 
 **Rừng đọc sách**　Gieo một mầm cây khi bắt đầu đọc và chăm rừng bằng thói quen mỗi ngày.
 
@@ -28,9 +28,17 @@ Trở về đúng dòng đang đọc giữa nền giấy sáng và những dãy 
 
 ## Cập nhật ngay trong ReadFlow
 
-Từ phiên bản 0.26.2, ReadFlow kiểm tra bản mới khi bạn mở Thư viện, tối đa một lần mỗi ngày. Chạm **Cập nhật** để tải ngay trong ứng dụng. Lần đầu, Android có thể hỏi quyền cài ứng dụng từ ReadFlow. Cho phép rồi quay lại để tiếp tục. Sau khi xác minh tệp, ReadFlow mở trình cài đặt để bạn xác nhận.
+Từ bản công khai 0.26.2, ReadFlow kiểm tra bản mới khi bạn mở Thư viện, tối đa một lần mỗi ngày. Chạm **Cập nhật** để tải ngay trong ứng dụng. Lần đầu, Android có thể hỏi quyền cài ứng dụng từ ReadFlow. Cho phép rồi quay lại để tiếp tục. Sau khi xác minh tệp, ReadFlow mở trình cài đặt để bạn xác nhận.
 
 Bạn có thể chọn **Nhắc sau**, **Bỏ qua bản này** hoặc tắt kiểm tra tự động trong Cài đặt. Để kiểm tra bất kỳ lúc nào, chọn **Cài đặt → Kiểm tra cập nhật**.
+
+## Gói âm thanh
+
+ReadFlow có sẵn 8 bản nhạc và 8 âm nền ngoại tuyến. Từ 0.26.3, mọi người dùng chung một bản cài đặt.
+
+Nếu đã có gói Lite riêng, hãy mở sách, chạm **⋯ → Không gian đọc → Playlist & Tệp → Gói Lite → Nhập gói Lite (.zip)**. Chọn tệp ZIP nguyên vẹn. Gói đã nhập được giữ khi cập nhật trên cùng thiết bị. Gỡ gói để nghe lại âm thanh có sẵn.
+
+Nếu đang dùng bản cá nhân 0.26.2, hãy nhập ZIP trước khi cài đè. Bạn cũng có thể nhập sau khi cập nhật. Giữ tệp ZIP để dùng khi đổi máy, gỡ ứng dụng hoặc xóa dữ liệu.
 
 ## Sách và dữ liệu
 
