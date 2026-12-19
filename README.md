@@ -18,7 +18,7 @@ Trở về đúng dòng đang đọc giữa nền giấy sáng và những dãy 
 
 **Góc nghe**　Chọn một trong 12 phòng đọc, nghe nhạc không lời cùng tiếng mưa xa hoặc sóng biển. Bạn có thể chỉnh từng lớp âm thanh, ghép sách với bản thu trên máy và hẹn giờ tắt.
 
-**Rừng đọc sách**　Gieo một mầm cây khi bắt đầu đọc và chăm rừng bằng thói quen mỗi ngày.
+**Rừng đọc sách**　Đọc một cuốn đủ 5 phút để gieo mầm và chăm rừng bằng thói quen mỗi ngày.
 
 ## Cài đặt
 
@@ -36,9 +36,13 @@ Bạn có thể chọn **Nhắc sau**, **Bỏ qua bản này** hoặc tắt ki�
 
 ReadFlow có sẵn 8 bản nhạc và 8 âm nền ngoại tuyến. Từ 0.26.3, mọi người dùng chung một bản cài đặt.
 
-Nếu đã có gói Lite riêng, hãy mở sách, chạm **⋯ → Không gian đọc → Playlist & Tệp → Gói Lite → Nhập gói Lite (.zip)**. Chọn tệp ZIP nguyên vẹn. Gói đã nhập được giữ khi cập nhật trên cùng thiết bị. Gỡ gói để nghe lại âm thanh có sẵn.
+## Đọc trên nhiều thiết bị
 
-Nếu đang dùng bản cá nhân 0.26.2, hãy nhập ZIP trước khi cài đè. Bạn cũng có thể nhập sau khi cập nhật. Giữ tệp ZIP để dùng khi đổi máy, gỡ ứng dụng hoặc xóa dữ liệu.
+Trong **Cài đặt → Đám mây và bộ nhớ**, kết nối cùng tài khoản Google trên mỗi máy. Nếu đã kết nối từ phiên bản trước, chọn **Bật đồng bộ toàn bộ** trên từng máy.
+
+Sách trong thư viện tự tải lên Drive qua Wi-Fi theo mặc định. ReadFlow cũng đồng bộ vị trí đọc, thời gian đọc, ghi chú, dấu trang, Sổ từ và Rừng. Trên máy mới, mở sách để tải về hoặc chọn **Giữ trên máy** để đọc ngoại tuyến.
+
+Trước khi đổi máy, chọn **Đồng bộ ngay** và kiểm tra hàng chờ. Sách ẩn, ấn bản ghép cả PDF và sách điện tử, tệp âm thanh riêng và khóa API không được tự tải lên.
 
 ## Sách và dữ liệu
 
